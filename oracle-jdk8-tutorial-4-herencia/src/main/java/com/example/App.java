@@ -20,8 +20,26 @@ public class App {
     	/* Si quisieramos crear un empleado que en el mismo momento de su creacion pudiesemos
     	* pasarle todas las propiedades de la clase Persona */
 
-    	Empleado empleado2 = new Empleado("Elida", "Almonte", "Garcia", Genero.MUJER);
+    	//Empleado empleado2 = new Empleado("Elida", "Almonte", "Garcia", Genero.MUJER);
  
+    	/* El objeto anterior que se le asigna a la variable empleado2, no se puede
+    	* construir actualmente tal y como fue construido cuando existia el constructor
+    	* que recibia los 4 argumentos que recibe este constructor, PERO en su 
+    	* lugar tenemos algo mucho, pero mucho, mejor, que es el patron Builder
+    	* que nos permite crear/instanciar cualquier objeto aunque no tengamos 
+    	* el constructor explicitamente, ademas que se hace innecesario suministrar
+    	* los campos de la clase en orden .*/
+    	
+    	Empleado empleado2 = Empleado.builder()
+				.nombre("Elida")
+				.primerApellido("Almonte")
+				.segundoApellido("Garcia")
+				.genero(Genero.MUJER)
+				.salario(new BigDecimal(3500.50))
+				.departamento(Departamento.DESARROLLO)
+				.build();
+    	
+    	
     	Empleado empleado3 = new Empleado (new BigDecimal(2500.25), Departamento.RRHH);
     	
     	/* Ejercicio #1 del Viernes 12 de Junio
