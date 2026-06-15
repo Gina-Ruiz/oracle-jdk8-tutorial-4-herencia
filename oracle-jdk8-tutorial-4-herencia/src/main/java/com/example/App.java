@@ -65,12 +65,21 @@ public class App {
     	
     	System.out.println(empleado3.toString());
     	
-    	Empleado empleado4 = new Empleado("Jackeline", "Avila", "Paredes",
-    			Genero.MUJER, new BigDecimal(4500.50), Departamento.DESARROLLO);
+    	//Empleado empleado4 = new Empleado("Jackeline", "Avila", "Paredes",
+    		//	Genero.MUJER, new BigDecimal(4500.50), Departamento.DESARROLLO);
     	
     	// Mostrar el horario de comida del empleado4
     	
-    	empleado4.muestraHorarioComida();
+    	Empleado empleado4 = Empleado.builder()
+				.nombre("Jackeline")
+				.primerApellido("Avila")
+				.segundoApellido("Paredes")
+				.genero(Genero.MUJER)
+				.salario(new BigDecimal(4500.50))
+				.departamento(Departamento.DESARROLLO)
+				.build();
+		
+		System.out.println(empleado4);
     	
     	
     }
