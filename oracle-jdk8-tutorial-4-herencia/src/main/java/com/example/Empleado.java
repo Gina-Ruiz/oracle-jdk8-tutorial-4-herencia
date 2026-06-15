@@ -74,8 +74,11 @@ public class Empleado extends Persona{
 				+ ", getGenero()=" + getGenero() + "]";
 	}
 
-	
-	
+	@Override
+	public void muestraHorarioDeComida() {
+		//TODO Auto-generated method stub
+		System.out.println("Horario de comida: 13:00 - 16:00");
+	}
 	
 	
 }

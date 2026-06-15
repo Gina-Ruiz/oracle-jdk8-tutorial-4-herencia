@@ -50,5 +50,10 @@ public class App {
     	Empleado empleado4 = new Empleado("Jackeline", "Avila", "Paredes",
     			Genero.MUJER, new BigDecimal(4500.50), Departamento.DESARROLLO);
     	
+    	// Mostrar el horario de comida del empleado4
+    	
+    	empleado4.muestraHorarioComida();
+    	
+    	
     }
 }
